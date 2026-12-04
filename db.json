@@ -227,16 +227,16 @@
       "id": "i3jhw",
       "nom": "Animation : synthétisation d'acide aminés depuis l'ADN",
       "lien": "/adn",
-      "description": "Découvrez visuellement toutes les étapes de la création d'acides aminés, de l'ADN en passant par l'épissage et autres méchanismes fascinants",
+      "description": "Découvrez visuellement toutes les étapes de la création d'acides aminés, de l'ADN en passant par l'épissage et autres mécanismes fascinants",
       "couleurFond": "#3f5f73",
-      "couleurTexte": "#fdf0e0",
+      "couleurTexte": "#fffaf4",
       "emojis": "🧬"
     },
     {
       "id": "w4so2",
       "nom": "Expo : perspective à la renaissance",
       "lien": "/romain",
-      "description": "Une salle d'exposition qui explore ce thème fascinant",
+      "description": "Une salle d'exposition qui explore ce thème fascinant à travers divers tableaux incontournables",
       "couleurFond": "#c9962b",
       "couleurTexte": "#211009",
       "emojis": "📐"
