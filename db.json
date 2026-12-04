@@ -225,7 +225,7 @@
   "outils": [
     {
       "id": "i3jhw",
-      "nom": "Animation : synthétisation d'acide aminés depuis l'ADN",
+      "nom": "Animation : du gène à la protéine",
       "lien": "/adn",
       "description": "Découvrez visuellement toutes les étapes de la création d'acides aminés, de l'ADN en passant par l'épissage et autres mécanismes fascinants",
       "couleurFond": "#3f5f73",
