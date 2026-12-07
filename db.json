@@ -85,6 +85,24 @@
         ]
       },
       {
+        "id": "mn5qc0",
+        "titre": "CPC",
+        "sousTitre": "Mme Tries",
+        "annees": [
+          "6e secondaire"
+        ],
+        "emoji": "📜",
+        "couleur": "#a9bbc6",
+        "unites": [
+          {
+            "id": "u29vsu",
+            "titre": "Épistémologie",
+            "dossier": "u-ilz3i",
+            "statut": "visible"
+          }
+        ]
+      },
+      {
         "id": "mnqz3z",
         "titre": "Chimie",
         "sousTitre": "Mr Maquestiau, Mr Djokoto",
@@ -229,24 +247,6 @@
             "titre": "Unité de testv2",
             "dossier": "exemple",
             "statut": "brouillon"
-          }
-        ]
-      },
-      {
-        "id": "mn5qc0",
-        "titre": "CPC",
-        "sousTitre": "Mme Tries",
-        "annees": [
-          "6e secondaire"
-        ],
-        "emoji": "📜",
-        "couleur": "#a9bbc6",
-        "unites": [
-          {
-            "id": "u29vsu",
-            "titre": "Épistémologie",
-            "dossier": "u-ilz3i",
-            "statut": "visible"
           }
         ]
       }
