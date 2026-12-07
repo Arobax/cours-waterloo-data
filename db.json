@@ -263,24 +263,6 @@
       "emojis": "🧬"
     },
     {
-      "id": "w4so2",
-      "nom": "Expo : perspective à la renaissance",
-      "lien": "/romain",
-      "description": "Une salle d'exposition qui explore ce thème fascinant à travers divers tableaux incontournables",
-      "couleurFond": "#c9962b",
-      "couleurTexte": "#211009",
-      "emojis": "📐"
-    },
-    {
-      "id": "lza8y",
-      "nom": "Expo : lumière dans la peinture de la renaissance",
-      "lien": "/expo",
-      "description": "Une exposition immersive qui vous fera découvrir tant par vos yeux qu'au sein de votre chair profonde les techniques d'ombres et de lumières proposées par les artistes de la renaissance",
-      "couleurFond": "#211009",
-      "couleurTexte": "#f5e0c8",
-      "emojis": "🕯️"
-    },
-    {
       "id": "3i0pu",
       "nom": "Chess engine",
       "lien": "/chess",
