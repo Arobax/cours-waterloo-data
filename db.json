@@ -85,6 +85,30 @@
         ]
       },
       {
+        "id": "mws2u3",
+        "titre": "Histoire",
+        "sousTitre": "Mme Fayt",
+        "annees": [
+          "6e secondaire"
+        ],
+        "emoji": "⏳",
+        "couleur": "#8fa37e",
+        "unites": [
+          {
+            "id": "u19wqz",
+            "titre": "La guerre froide — partie 2",
+            "dossier": "u-ftp2f",
+            "statut": "visible"
+          },
+          {
+            "id": "uysmbj",
+            "titre": "La guerre froide — Partie 1",
+            "dossier": "u-gxv4k",
+            "statut": "visible"
+          }
+        ]
+      },
+      {
         "id": "mnqz3z",
         "titre": "Chimie",
         "sousTitre": "Mr Maquestiau, Mr Djokoto",
@@ -154,24 +178,6 @@
             "id": "ugcdh3",
             "titre": "Livre : Death in the Dojo",
             "dossier": "u-mszij",
-            "statut": "visible"
-          }
-        ]
-      },
-      {
-        "id": "mws2u3",
-        "titre": "Histoire",
-        "sousTitre": "Mme Fayt",
-        "annees": [
-          "6e secondaire"
-        ],
-        "emoji": "⏳",
-        "couleur": "#8fa37e",
-        "unites": [
-          {
-            "id": "uysmbj",
-            "titre": "La guerre froide — Partie 1",
-            "dossier": "u-gxv4k",
             "statut": "visible"
           }
         ]
