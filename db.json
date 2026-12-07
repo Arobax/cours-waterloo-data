@@ -80,6 +80,37 @@
             "id": "u72tba",
             "titre": "😉",
             "dossier": "u-g6atz",
+            "statut": "brouillon"
+          }
+        ]
+      },
+      {
+        "id": "mnqz3z",
+        "titre": "Chimie",
+        "sousTitre": "Mr Maquestiau, Mr Djokoto",
+        "annees": [
+          "5e secondaire",
+          "6e secondaire"
+        ],
+        "emoji": "🧪",
+        "couleur": "#5e3a52",
+        "unites": [
+          {
+            "id": "uxftjb",
+            "titre": "Trouver le pH à partir de Concentration Acide",
+            "dossier": "u-t1j64",
+            "statut": "visible"
+          },
+          {
+            "id": "uchdjq",
+            "titre": "Alcènes et polymères",
+            "dossier": "u-n14k7",
+            "statut": "visible"
+          },
+          {
+            "id": "u8t75o",
+            "titre": "Liaisons chimiques (covalentes, ioniques, métalliques,...)",
+            "dossier": "u-txqch",
             "statut": "visible"
           }
         ]
@@ -104,31 +135,6 @@
             "id": "uysmbj",
             "titre": "La guerre froide — Partie 1",
             "dossier": "u-gxv4k",
-            "statut": "visible"
-          }
-        ]
-      },
-      {
-        "id": "mnqz3z",
-        "titre": "Chimie",
-        "sousTitre": "Mr Maquestiau, Mr Djokoto",
-        "annees": [
-          "5e secondaire",
-          "6e secondaire"
-        ],
-        "emoji": "🧪",
-        "couleur": "#5e3a52",
-        "unites": [
-          {
-            "id": "uchdjq",
-            "titre": "Alcènes et polymères",
-            "dossier": "u-n14k7",
-            "statut": "visible"
-          },
-          {
-            "id": "u8t75o",
-            "titre": "Liaisons chimiques (covalentes, ioniques, métalliques,...)",
-            "dossier": "u-txqch",
             "statut": "visible"
           }
         ]
@@ -223,6 +229,24 @@
             "titre": "Unité de testv2",
             "dossier": "exemple",
             "statut": "brouillon"
+          }
+        ]
+      },
+      {
+        "id": "mn5qc0",
+        "titre": "CPC",
+        "sousTitre": "Mme Tries",
+        "annees": [
+          "6e secondaire"
+        ],
+        "emoji": "📜",
+        "couleur": "#a9bbc6",
+        "unites": [
+          {
+            "id": "u29vsu",
+            "titre": "Épistémologie",
+            "dossier": "u-ilz3i",
+            "statut": "visible"
           }
         ]
       }
