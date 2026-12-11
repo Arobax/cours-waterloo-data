@@ -263,6 +263,15 @@
       "emojis": "🧬"
     },
     {
+      "id": "b4cgr",
+      "nom": "Pulse Player",
+      "lien": "/pulse",
+      "description": "Un moteur de visuels dynamiques et colorés qui accompagne les musiques les plus profondes",
+      "couleurFond": "#d9a79a",
+      "couleurTexte": "#211009",
+      "emojis": "🎵"
+    },
+    {
       "id": "3i0pu",
       "nom": "Chess engine",
       "lien": "/chess",
